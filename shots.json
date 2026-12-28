@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.png", "query": "?shot=1" },
+  { "name": "2-sweeping.png", "query": "?shot=2" },
+  { "name": "3-takeout.png", "query": "?shot=3" },
+  { "name": "4-score-table.png", "query": "?shot=4" }
+]
